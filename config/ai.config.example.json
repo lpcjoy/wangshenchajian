@@ -1,0 +1,5 @@
+{
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+  "api_key": "YOUR_API_KEY",
+  "model": "doubao-seed-2-0-mini-260215"
+}
